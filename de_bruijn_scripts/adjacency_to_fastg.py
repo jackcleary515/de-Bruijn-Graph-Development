@@ -28,7 +28,7 @@ def build_db_graph(edges):
         nodes.add(source)
         nodes.add(target)
         adjacency[source].append(target) # This builds a dictionary of our source and target tuples from clean_edges
-        return sorted(nodes), adjacency
+    return sorted(nodes), adjacency
 
 # Create the output file with our nodes and adjacency dictionary
 

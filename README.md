@@ -27,7 +27,7 @@ Running the code will automatically result in the following files in the `output
 
 ## Using Bandage:
 
-Bandage can be downloaded via the `Bandage` folder, containg a zip file for the software for Mac and a sample output de Bruijn graph for reference. Installation can also be done with the following link below:
+Bandage can be downloaded via the `Bandage` folder, containing a zip file for the software for Mac and a sample output de Bruijn graph for reference. Installation can also be done with the following link below:
 
 Bandage Installation: https://rrwick.github.io/Bandage/
 
